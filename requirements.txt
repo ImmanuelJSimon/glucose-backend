@@ -2,3 +2,5 @@ Flask
 flask-cors
 gunicorn
 numpy
+scipy
+matplotlib
